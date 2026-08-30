@@ -55,6 +55,7 @@
 * [University of Virginia Tibet Center](http://uvatibetcenter.org)
 * [Rangjung Yeshe Institute](http://www.ryi.org/programs/online-learning)
 * [New Books in Buddhist Studies](http://newbooksnetwork.com/category/religion-faith/buddhist-studies/) 🎧
+* [RuShiWoWen](https://rushiwowen.co) - Free reader for the CBETA Chinese Buddhist Canon (4,500+ texts), pairing classical Chinese with AI-assisted vernacular translation and paragraph-level explanations, in Chinese, English, and Japanese. 🇨🇳🇯🇵
 
 # Notable Teachers
 
