@@ -36,6 +36,7 @@
 
 * [Where Buddhism and Science Meet: Teachings, Commentary, and News](https://www.lionsroar.com/buddhism-science-teachings-reports-commentaries-and-conversations/)
 * [Mind and Life Institute](https://www.mindandlife.org) - Founded in 1991 to establish the field of contemplative sciences. Based in Charlottesville, Va., the institute provides a home for scholars and scientists from different disciplines around the world to incorporate contemplative practices into various fields of study.
+* [Attention, Not Self](https://github.com/shimo4228/attention-not-self) - A bilingual inquiry into Buddhist Abhidharma and computational phenomenology, bringing together comparative essays and a structured knowledge graph.
 * [Is Buddhism the Most Science-Friendly Religion?](https://blogs.scientificamerican.com/guest-blog/is-buddhism-the-most-science-friendly-religion/)
 * [Why (Science Says) Buddhism Is True](https://tricycle.org/trikedaily/why-buddhism-is-true-science/) 🎧
 
